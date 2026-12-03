@@ -1,0 +1,5 @@
+{
+  "data": {
+    "configiqGpuTest": "{\"backend\":{\"remoteEntry\":\"/remoteEntry.js\",\"authorize\":false,\"tls\":false,\"service\":{\"name\":\"configiq-gpu-test-ui\",\"namespace\":\"cp-configiq-gpu-test\",\"port\":8080}}}"
+  }
+}

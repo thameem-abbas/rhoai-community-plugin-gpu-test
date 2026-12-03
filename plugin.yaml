@@ -1,0 +1,24 @@
+name: configiq-gpu-test
+displayName: GPU Test
+version: 0.1.0
+description: One-GPU computation test through the authenticated dashboard Kubernetes proxy
+maintainer: thameem-abbas
+repository: https://github.com/thameem-abbas/rhoai-community-plugin-gpu-test
+image:
+  repository: quay.io/rh-ee-thibrahi/rhoai-community-plugin-gpu-test
+  tag: 0.1.0
+remoteName: configiqGpuTest
+remoteEntry: /remoteEntry.js
+routes:
+  - /configiq-gpu-test/*
+# Documentation only: this does not grant permissions or claim tested host compatibility.
+rbac:
+  - apiGroups: [batch]
+    resources: [jobs]
+    verbs: [create, get, delete]
+  - apiGroups: [""]
+    resources: [pods]
+    verbs: [list]
+  - apiGroups: [""]
+    resources: [pods/log]
+    verbs: [get]

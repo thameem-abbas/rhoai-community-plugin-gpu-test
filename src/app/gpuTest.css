@@ -1,0 +1,7 @@
+.gpu-test { padding: 24px; max-width: 1100px; }
+.gpu-test p, .gpu-test dl, .gpu-test details { margin-block: 16px; }
+.gpu-test label { display: block; font-weight: bold; margin-top: 16px; }
+.gpu-test input { padding: 8px; min-width: 280px; }
+.gpu-test dd { margin-bottom: 8px; overflow-wrap: anywhere; }
+.gpu-test pre { white-space: pre-wrap; overflow-wrap: anywhere; background: #f5f5f5; color: #151515; padding: 12px; }
+.gpu-test-actions { display: flex; gap: 12px; flex-wrap: wrap; }

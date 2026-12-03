@@ -1,0 +1,6 @@
+apiVersion: v2
+name: configiq-gpu-test
+description: Static RHOAI community plugin for one-GPU smoke testing
+type: application
+version: 0.1.0
+appVersion: 0.1.0

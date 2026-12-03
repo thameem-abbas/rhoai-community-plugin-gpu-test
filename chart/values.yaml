@@ -1,0 +1,6 @@
+image:
+  repository: quay.io/rh-ee-thibrahi/rhoai-community-plugin-gpu-test
+  tag: 0.1.0
+  digest: ""
+imagePullSecrets:
+  - name: quay-gpu-test-pull
